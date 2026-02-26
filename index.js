@@ -1,3 +1,6 @@
+
+
+
 const box = document.querySelector(".box")
 const burgerBtn = document.querySelector(".burger")
 const productsEl = document.querySelector(".products")
